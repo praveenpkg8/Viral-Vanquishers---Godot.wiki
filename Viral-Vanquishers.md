@@ -12,3 +12,20 @@ experiment to see if it will work, why does the researcher believe that it might
 - There’s a significant difference in a game teaching biology to a
 kindergartener or to a college student
 ### Genre(s)
+
+
+### Game Juice
+---
+- Color on Impact
+- shape
+- knockback
+- particles
+- Suttle Screen shake
+
+
+## ROUND 1
+---
+### Mechanics
+- Collectable mechanisim but want it to be random.
+- Come up with a algo when having a collectable there should be balance. Each collectable unit would have negative or positive value and user has to maintain netural range at the end timer.
+- (If have time) the value should be given a clue for value of positive and negative imact based on the color tone
